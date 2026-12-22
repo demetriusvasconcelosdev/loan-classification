@@ -23,3 +23,15 @@ Label validation lives in `analysis/domain.py`. The workflow accepts a data sour
 ## Verification
 
 Run `python -m unittest discover -s tests` and `python analyze.py` from the repository root.
+
+<!-- fluxo -->
+## Análise com dados de demonstração
+
+A floresta aleatória classifica os exemplos a partir de renda, valor solicitado e outras variáveis. A matriz permite contar os erros de cada classe no conjunto de teste.
+
+Execute `python analyze.py` sem argumentos para usar a amostra incluída ou gerada pelo projeto. A execução produz `output/evaluation.png` e grava o resumo em `output/summary.csv`.
+
+**1. Matriz de confusão das solicitações de exemplo**
+
+![Matriz de confusão das solicitações de exemplo](docs/fluxo/1.png)
+<!-- /fluxo -->
